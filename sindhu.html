@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Digital portfolio </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Portfolio</title>
+
+  <style>
+    /* ==== Basic Styles ==== */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f1f9f0;
+      color: #333;
+    }
+    header {
+      background:navy;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      margin-top: 60px;
+      background:none
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+  
+    }
+    nav a:hover {
+      text-decoration: none;
+      color:#f9f9f9;
+       }
+
+    .container {
+      max-width:900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      background:pink;
+      padding: 20px;
+      margin-bottom: 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(8,9,8,5);
+    }
+
+    h2 {
+      color: green;
+      margin-bottom: 10;
+      text-align:center;
+      text-decoration:underline;
+      background:none;
+      box-shadow:2px 4px rgba(0,0,0,0);
+    }
+
+  
+.wrapper img{
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  border: 3px solid #333;
+  object-fit:cover;
+}
+
+    table {
+      width:100px;
+      height:100px;
+      border-collapse: collapse;
+     }
+    th, td {
+      border: 3px solid #000;
+      padding: 0px;
+      text-align: center;
+    }
+    th {
+      background: none;
+      color: block;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .project-card{
+      background:rgb(238,130,190);
+      padding:15px;
+      margin:10px0;
+      border-radius:9%;
+      transition:transform 0.9s;
+    }
+    .project-card:hover{
+      transform:scale(1.00);
+    }
+    
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: navy;
+      color: white;
+      margin-top: 20px;
+ }
+  button{
+    background:purple;
+    color:yellow;
+    padding:10px 15px;
+    font-size: 16px;
+    font-weight:bold;
+    border-radius:5px;
+    cursor:pointer;
+    border:none;
+  }
+  button:hover{
+    background:darked;
+
+  }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="wrapper"  >
+
+      <img src="/storage/emulated/0/Download/profile.jpg" alt="profile" class="profilr">
+      </div>
+      
+      <h2>About Me</h2>
+      <p>Hello! My name is <b>Sindhu Byravi</b>. I am currently pursuing <b>B.Sc. Computer Science.</b>  
+      I am passionate about web development, programming, and learning new technologies.</p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2>Education</h2>
+      <table>
+        <tr>
+          <th>Course</th>
+          <th>College/School</th>
+          <th>%</th>
+          <th>year</th>
+        </tr>
+        <tr>
+          <td>B.Sc. Computer Science</td>
+          <td>GASC,ANTHIYUR-ERODE.</td>
+          <td>73%</td>
+          <td>2024-2027</td>
+        </tr>
+        <tr>
+          <td>10th</td>
+          <td>GHS,DEVIPATTINAM</td>
+          <td>79%</td>
+          <td>2021-2022</td>
+        </tr>
+        <tr>
+          <td>12th</td>
+          <td>GHSS,DEVIPATINAM</td>
+          <td>78%</td>
+          <td>2023-2024</td>
+        </tr>
+         </table>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-card">
+      <h3> Profile Website</h3>
+      <p>A personal portfolio built using HTML,CSS,and JAVASCRIPT</p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ol>
+        <li>HTML & CSS</li>
+        <li>JavaScript Basics</li>
+        <li>C / C++ Programming</li>
+        <li>Java</li>
+      </ol>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p><b>Email</b>: <a href="sindhubyravimunish@gmail.com">sindhu@example.com</a></p>
+      <p><b>Phone no</b>: +91-8438937750</p>
+      <p><b>Location</b>: Devipattinam,Ramanathapuram,Tamil Nadu.</p>
+      <button onclick="showMessage()">Say Hello</button>
+      <p id="message"></p>
+  </section>
+  </div>
+
+  
+  <script>
+  function showMessage(){
+    document.getElementById("message").innerHTML="Thank you for visiting my portfolio";
+  }
+  </script>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Your Name | Student Portfolio
+  </footer>
+</body>
+</html>}
+<!-- partial -->
+  
+</body>
+</html>
